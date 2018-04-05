@@ -1,6 +1,6 @@
 Vagrant Virtual Environment
 
-中文文档参考: [中文版本](README-CN.md)
+中文文档参考: [中文版本](HOME-CN.md)
 
 Start to write some projects via different languages recently. In order to keep the HOST machine clean and tidy, I decide to use Vagrant(virtuabox provider) as develop environment.
 
